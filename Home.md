@@ -1,4 +1,7 @@
 
+![fb2](https://github.com/NikhilxSuiwal/1sttask/assets/140813563/dfb309d6-5e8b-41a4-84b4-ccc4a00532e3)
+![google](https://github.com/NikhilxSuiwal/1sttask/assets/140813563/84ff5b75-feca-4d95-a073-b3792c16d417)
+
 ![5023096](https://github.com/NikhilxSuiwal/1sttask/assets/140813563/9420c0a3-e870-4a3d-9e64-79a0f977d4ab)
 ![favicon](https://github.com/NikhilxSuiwal/1sttask/assets/140813563/96af1a15-1044-4531-a587-5f658da033f8)
 ![fb](https://github.com/NikhilxSuiwal/1sttask/assets/140813563/fadc1096-9b4a-47fd-9c01-3b9c475a7dc4)
